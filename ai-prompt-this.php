@@ -1,7 +1,6 @@
 <?php
 /**
  * Plugin Name:       AI PromptThis
- * Plugin URI:        https://kobayashi.ca
  * Description:       Deep-link buttons to send page content to AI platforms (ChatGPT, Claude, Gemini, Grok, Perplexity).
  * Version:           1.0.0
  * Requires at least: 6.6
