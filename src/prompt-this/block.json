@@ -27,12 +27,12 @@
 				"blockGap": true
 			}
 		},
-		"border": {
+		"__experimentalBorder": {
 			"color": true,
 			"radius": true,
 			"style": true,
 			"width": true,
-			"defaultControls": {
+			"__experimentalDefaultControls": {
 				"color": true,
 				"radius": true,
 				"style": true,
